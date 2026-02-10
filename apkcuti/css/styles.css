@@ -1,0 +1,368 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+* {
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+}
+body {
+    font-family: "Rubik", sans-serif;
+    background-color: #f5f5f5;
+    padding:0;
+    margin:0;
+}
+.navbar {
+    border-bottom:1px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: white;
+}
+.navbar-brand {
+    font-weight: bold;
+}
+.navbar ul {
+    margin:0;
+    padding: 0;
+    display: flex;
+    list-style-type: none;
+    gap: 15px;
+    font-size: 13px;
+}
+.content {
+    padding: 25px;
+}
+.box {
+    border:1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    min-height: 100px;
+    margin: 0 auto;
+}
+.box-header {
+    border-bottom: 1px solid #ccc;
+    padding: 15px;
+}
+.box-content {
+    padding: 15px;
+}
+table {
+    border:1px solid #ccc;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+table tr td {
+    border:1px solid #ccc;
+    padding: 10px;
+}
+.box.w-30 {
+    width: 300px;
+}
+.box.w-36 {
+    width: 360px;
+}
+.form-group {
+    margin-bottom: 10px;
+}
+.form-group label{
+    font-size: 13px;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 8px 12px;
+    width: 100%;
+}
+.btn {
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.btn.btn-dark {   
+    background-color: #333;
+    color: white;
+}
+.btn.btn-light {
+    background-color: #f4f4f4;
+    color: #333;
+}
+.container-absensi {
+    border:1px solid #ccc;
+    border-radius: 5px;
+    padding: 15px;
+    display: flex;
+}
+.container-absensi div {
+    flex: 1;
+    text-align: center;
+}
+.box-table {
+    overflow-x: scroll;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+}
+li.dropdown{
+    position: relative;
+}
+li.dropdown::before{
+    content: "\25BE";
+    display: block;
+    position: absolute;
+    right: -10px;
+}
+li.dropdown:hover ul{
+    display: block;
+}
+li.dropdown ul{
+    border: 1px solid #ccc;
+    position: absolute;
+    background-color: white;
+    border: radius 5px;
+    display: none;
+    top: 100%;
+    right: 0;
+}
+li.dropdown ul li {
+    text-wrap: nowrap;
+}
+li.dropdown ul li a {
+    padding: 8px 12px;
+    display: inline-block;
+}
+.btn-approve {
+    background-color: #28a745; /* hijau */
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-approve:hover {
+    background-color: #218838;
+}
+
+.btn-reject {
+    background-color: #dc3545; /* merah */
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-reject:hover {
+    background-color: #c82333;
+}
+.logo img {
+    width: 180px;        /* BESARIN DIKIT (ubah sesuai selera) */
+    height: auto;        /* biar tidak gepeng */
+}
+.dashboard-card {
+    width: 320px;
+    display: flex;
+    background: #3b82f6;
+    color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.card-left {
+    width: 90px;
+    background: rgba(255,255,255,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+}
+
+.card-right {
+    padding: 15px;
+    flex: 1;
+}
+
+.card-right h2 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.card-right small {
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+.content {
+     margin-top: 0;
+    display: flex;
+    justify-content: center; /* horizontal */
+    align-items: center;     /* vertical */
+    min-height: 80vh;        /* tinggi layar */
+}
+
+.dashboard-card {
+    display: flex;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+.card-left {
+    font-size: 40px;
+    margin-right: 15px;
+}
+
+.card-right h2 {
+    margin: 0;
+}
+.content {
+    display: flex;
+    flex-direction: column; /* Menyusun konten ke bawah */
+    justify-content: center; /* Tengah vertikal */
+    align-items: center;     /* Tengah horizontal */
+    min-height: 40vh;        /* Memberi ruang agar bisa benar-benar di tengah layar */
+    text-align: center;      /* Memastikan teks di dalam card juga rata tengah */
+}
+
+/* Mengatur Card agar lebih rapi saat di tengah */
+.dashboard-card {
+    background: #ffa600;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px; /* Batas lebar kartu */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-right {
+    text-align: center;
+}
+/* Container Utama Dashboard */
+.dashboard-wrapper {
+    display: flex;
+    justify-content: center; /* Menyusun kartu ke tengah secara horizontal */
+    align-items: flex-start; /* Menjaga kartu tetap rata atas */
+    gap: 30px;               /* Jarak antar kartu */
+    padding: 40px 20px;
+    flex-wrap: wrap;         /* Kartu otomatis pindah ke bawah jika layar sempit (seperti di HP) */
+}
+
+/* Style Dasar Kartu Dashboard */
+.card-dashboard {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.07);
+    padding: 35px 25px;
+    flex: 1;                 /* Membuat kartu fleksibel menyesuaikan lebar */
+    max-width: 400px;        /* Batas maksimal lebar kartu */
+    min-width: 300px;        /* Batas minimal lebar agar tidak terlalu gepeng */
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek saat kartu diarahkan kursor */
+.card-dashboard:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 50px rgba(0,0,0,0.12);
+}
+
+.card-icon {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.card-label {
+    color: #888;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1.2px;
+}
+
+.card-value {
+    font-size: 3.8rem;
+    font-weight: 900;
+    margin: 5px 0;
+    color: #2d3436;
+}
+
+/* Statistik di bagian bawah kartu */
+.card-stats { 
+    display: flex; 
+    justify-content: space-between; 
+    margin-top: 25px; 
+    padding-top: 20px; 
+    border-top: 1px dashed #eee; 
+}
+
+.stat-item { flex: 1; }
+.stat-item p { margin: 0; font-size: 11px; color: #b2bec3; text-transform: uppercase; }
+.stat-item b { font-size: 18px; color: #2d3436; display: block; }
+
+/* Link Tombol Detail */
+.btn-link-dashboard { 
+    display: inline-block;
+    margin-top: 25px; 
+    color: #6f42c1; 
+    text-decoration: none; 
+    font-weight: 700; 
+    font-size: 13px; 
+}
+
+/* Tema Kartu Ungu (Khusus SDM/Admin) */
+.card-purple {
+    background: linear-gradient(135deg, #6f42c1 0%, #a29bfe 100%);
+    color: white;
+}
+
+.card-purple .card-value, 
+.card-purple .card-label, 
+.card-purple .stat-item b,
+.card-purple .stat-item p { 
+    color: #ffffff !important; 
+}
+
+.card-purple .btn-link-dashboard { 
+    color: #ffffff; 
+    border: 1px solid rgba(255,255,255,0.4); 
+    padding: 6px 15px; 
+    border-radius: 20px; 
+}
+
+/* Variasi Kartu Orange (Gradient) */
+.card-orange {
+    background: linear-gradient(135deg, #ff9f43 0%, #ff6b6b 100%);
+    color: white;
+    border: none;
+}
+
+.card-orange .card-value, 
+.card-orange .card-label, 
+.card-orange .stat-item b,
+.card-orange .stat-item p { 
+    color: #ffffff !important; 
+}
+
+.card-orange .btn-link-dashboard { 
+    color: #ffffff; 
+    border: 1px solid rgba(255,255,255,0.4); 
+    padding: 6px 15px; 
+    border-radius: 20px; 
+    background: rgba(255,255,255,0.1);
+}
+
+.card-orange .btn-link-dashboard:hover {
+    background: rgba(255,255,255,0.2);
+}
